@@ -737,10 +737,29 @@ body.case-study-page main {
 }
 
 .cs-stretch-board .cs-slide-section {
+  position: relative;
   gap: 0;
   margin: 0;
   padding: 0;
   scroll-margin-top: calc(var(--cs-header-h, 58px) + 16px);
+}
+
+/* Interactive PDF Link Hotspots overlaid cleanly over slide images */
+.cs-pdf-link-hotspot {
+  position: absolute;
+  display: block;
+  z-index: 15;
+  cursor: pointer;
+  pointer-events: auto;
+  border-radius: 8px;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cs-pdf-link-hotspot:hover,
+.cs-pdf-link-hotspot:focus-visible {
+  background-color: rgba(59, 130, 246, 0.12);
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.45);
+  outline: none;
 }
 
 .cs-stretch-img {
