@@ -762,7 +762,8 @@ body.case-study-page main {
   outline: none;
 }
 
-.cs-stretch-img {
+.cs-stretch-img,
+.cs-stretch-video {
   width: 100%;
   height: auto;
   display: block;
