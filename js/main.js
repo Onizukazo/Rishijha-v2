@@ -1,5 +1,5 @@
 /* ============================================================
-   main.js - Interactions, Lenis Smooth Scroll & PX PUSH Effects
+   main.js - Interactions, Lenis Smooth Scroll & Effects
    ============================================================ */
 (function () {
   "use strict";
@@ -67,7 +67,7 @@
   });
 
   /* ------------------------------------------------------------
-     2. SPLITTING.JS INITIALIZATION (Authentic PX PUSH JP helper)
+     2. SPLITTING.JS INITIALIZATION
      ------------------------------------------------------------ */
   if (typeof window.Splitting === "function") {
     try {
@@ -99,7 +99,7 @@
   }
 
   /* ------------------------------------------------------------
-     2b. AUTHENTIC PX PUSH TEXT ANIMATOR (CIPHER SCRAMBLE HOVER EFFECT)
+     2b. TEXT ANIMATOR (CIPHER SCRAMBLE HOVER EFFECT)
      ------------------------------------------------------------ */
   var RANDOM_CIPHER_CHARS = ["a","b","c","d","e","f","g","h","i","j","k","l","m","n","o","p","q","r","s","t","u","v","w","x","y","z","!","@","#","$","%","*","-","_","+","=",";",":","/","?","~"];
 
@@ -266,7 +266,7 @@
   initHoverTextEffects();
 
   /* ------------------------------------------------------------
-     3. GSAP SCROLLTRIGGER EFFECTS (PX PUSH style)
+     3. GSAP SCROLLTRIGGER EFFECTS
      ------------------------------------------------------------ */
   if (typeof window.gsap !== "undefined" && typeof window.ScrollTrigger !== "undefined" && !reducedMotion) {
     var gsap = window.gsap;
@@ -281,7 +281,7 @@
         !!(navigator.userAgent && navigator.userAgent.match(/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i));
     };
 
-    /* ── Authentic PX PUSH Staggered Blinds Overlay Transitions ── */
+    /* ── Staggered Blinds Overlay Transitions ── */
     var isMob = isMobile();
 
     // On mobile touch screens, skip staggered blinds overlay to eliminate horizontal stripes and hazardous transitions
@@ -300,7 +300,7 @@
     } else {
       var rowsCount = 10;
 
-      // Dynamically populate strip divs inside each overlay (matching pxpush vP)
+      // Dynamically populate strip divs inside each overlay
       document.querySelectorAll(".overlay").forEach(function (overlayEl) {
         if (overlayEl.dataset.overlayReady === "true") return;
         overlayEl.innerHTML = "";
@@ -906,7 +906,7 @@
   }
 
   /* ------------------------------------------------------------
-     11. PIXEL GRID CURSOR & PRECISION POINTER (Authentic PX PUSH)
+     11. PIXEL GRID CURSOR & PRECISION POINTER
      ------------------------------------------------------------ */
   var cursorEl = document.querySelector(".cursor");
   var cursorDot = document.getElementById("cursorDot");
@@ -3035,7 +3035,7 @@
   }
 
   /* ------------------------------------------------------------
-     15. PXPUSH STICKY STACKING METHODOLOGY CARDS
+     15. STICKY STACKING METHODOLOGY CARDS
      ------------------------------------------------------------ */
   function initStickyStackingCards() {
     var section = document.querySelector(".section.section__blue");
@@ -3478,12 +3478,12 @@ document.addEventListener('DOMContentLoaded', function() {
     }
   }
 
-  // Initialize Experience hover reveal popup (pxpush journal interaction)
+  // Initialize Experience hover reveal popup
   initExperienceHoverReveal();
 });
 
 // ============================================================
-// EXPERIENCE HOVER REVEAL INTERACTION (PXPUSH JOURNAL STYLE)
+// EXPERIENCE HOVER REVEAL INTERACTION
 // ============================================================
 function initExperienceHoverReveal() {
   if (window.matchMedia && window.matchMedia('(hover: none) or (pointer: coarse)').matches) {

@@ -1,6 +1,6 @@
 /* ============================================================
 
-   PORTFOLIO - design system (PX PUSH aesthetics & visual fidelity)
+   PORTFOLIO - design system
 
    ============================================================ */
 
@@ -614,7 +614,7 @@ p.lead.lead__indent.splitting > .word:first-child {
 
 
 
-/* Vignette (curved bezel from pxpush crt.png + radial corner falloff) */
+/* Vignette (curved bezel from crt.png + radial corner falloff) */
 
 .vignette {
 
@@ -916,7 +916,7 @@ p.lead.lead__indent.splitting > .word:first-child {
 
 
 
-/* ==================== SECTION TRANSITIONS (PX PUSH Overlay Blinds) ==================== */
+/* ==================== SECTION TRANSITIONS (Overlay Blinds) ==================== */
 
 .overlay {
 
@@ -3326,7 +3326,7 @@ section .marqueeText {
 
 
 
-/* ==================== BENEFITS / METHODOLOGY (PXPUSH STICKY STACKING) ==================== */
+/* ==================== BENEFITS / METHODOLOGY (STICKY STACKING) ==================== */
 
 .section__blue {
 
@@ -4530,7 +4530,7 @@ body.in-works-section .cursor,
 
 
 
-/* ==================== PX PUSH TEXT EFFECTS & SPLITTING ==================== */
+/* ==================== TEXT EFFECTS & SPLITTING ==================== */
 
 .line {
 
@@ -6926,7 +6926,7 @@ body.is-loading .cursor {
 }
 
 /* ============================================================
-   AUTHENTIC PXPUSH / PHILIP READMAN WORKS PINNED SHOWCASE
+   WORKS PINNED SHOWCASE
    ============================================================ */
 @media screen and (min-width: 821px) {
   .section--works {
@@ -7093,7 +7093,7 @@ body.is-loading .cursor {
 }
 
 /* ============================================================
-   EXPERIENCE SECTION (PXPUSH JOURNAL STYLE)
+   EXPERIENCE SECTION
    ============================================================ */
 .section--experience {
   --background: var(--bgcolor);
@@ -7306,7 +7306,7 @@ section .benefits h4 {
 }
 
 /* ============================================================
-   EXPERIENCE HOVER REVEAL POPUP (PXPUSH JOURNAL STYLE)
+   EXPERIENCE HOVER REVEAL POPUP
    ============================================================ */
 .experience__list {
   position: relative;
@@ -7429,7 +7429,7 @@ section .benefits h4 {
 }
 
 /* ============================================================
-   AUTHENTIC PXPUSH LINK HOVER ANIMATION (CIPHER TEXT SCRAMBLE)
+   LINK HOVER ANIMATION (CIPHER TEXT SCRAMBLE)
    ============================================================ */
 .hover_effect {
   position: relative;

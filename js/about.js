@@ -1,5 +1,5 @@
 /* ============================================================
-   ABOUT PAGE JAVASCRIPT (AUTHENTIC PXPUSH SYSTEM)
+   ABOUT PAGE JAVASCRIPT
    ============================================================ */
 
 (function () {
@@ -706,7 +706,7 @@
       var rowsCount = window.innerWidth <= 600 ? 15 : 10;
 
       var triggerEl = parentSection || d;
-      // Exact PX PUSH transition architecture:
+      // Section transition architecture:
       // Trigger as the section's bottom hits viewport bottom ('bottom bottom'),
       // wiping upward across 75% scroll duration seamlessly into the blue section.
       var startPos = 'bottom bottom';
@@ -756,7 +756,7 @@
     });
   }
 
-  // 5. ================= ACCORDIONS (AUTHENTIC PXPUSH) =================
+  // 5. ================= ACCORDIONS =================
   var faqItems = document.querySelectorAll('.faqs__list');
   faqItems.forEach(function (item) {
     var content = item.querySelector('.accordion__content');

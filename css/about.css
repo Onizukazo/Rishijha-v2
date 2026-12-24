@@ -1,5 +1,5 @@
 /* ============================================================
-   ABOUT PAGE STYLES (AUTHENTIC PXPUSH SYSTEM)
+   ABOUT PAGE STYLES
    ============================================================ */
 
 /* Digicam 3D Hero */
@@ -293,7 +293,7 @@
   position: relative;
 }
 
-/* Thin top divider line matching PX PUSH */
+/* Thin top divider line */
 .accordion:before {
   border-top: 1px solid rgba(255, 255, 255, 0.2);
   content: "";
